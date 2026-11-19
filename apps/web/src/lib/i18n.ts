@@ -155,6 +155,15 @@ export const t = {
     tech: "Servern står i Stockholm (AWS), och koden är öppen för den som vill titta:",
     codeUrl: "https://github.com/urban-eriksson/sopkoll",
     codeLabel: "github.com/urban-eriksson/sopkoll",
+    controllerTitle: "Personuppgiftsansvar",
+    controller:
+      "Sopkoll drivs av Urban Eriksson, som är personuppgiftsansvarig. Frågor om appen eller dina uppgifter:",
+    contactEmail: "sopkoll@korist.se",
+    purpose:
+      "Uppgifterna används bara för att skicka de påminnelser du själv har slagit på. Utöver sopkoll hanteras de av AWS, som driver servern, och av Apples, Googles eller Mozillas notistjänst, som levererar notiserna.",
+    rights:
+      "Du har rätt att få veta vilka uppgifter som finns om dig, att få dem rättade eller raderade, och att klaga hos Integritetsskyddsmyndigheten (IMY).",
+    independent: "Sopkoll är fristående och har inget samband med Stockholm Vatten och Avfall.",
   },
   push: {
     enable: "Slå på notiser",

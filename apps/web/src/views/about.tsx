@@ -40,6 +40,21 @@ export function About() {
           </a>
         </p>
       </Section>
+
+      <Section title={a.controllerTitle}>
+        <p>
+          {a.controller}{" "}
+          <a
+            href={`mailto:${a.contactEmail}`}
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            {a.contactEmail}
+          </a>
+        </p>
+        <p>{a.purpose}</p>
+        <p>{a.rights}</p>
+        <p>{a.independent}</p>
+      </Section>
     </Page>
   );
 }
