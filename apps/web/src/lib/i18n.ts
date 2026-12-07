@@ -32,7 +32,7 @@ export const t = {
     iphone: "iPhone",
     android: "Android",
     iosStep1: "Öppna sidan i Safari på telefonen",
-    iosStep2: "Öppna menyn ⋯ (Mer), tryck sedan på Dela",
+    iosStep2: "Tryck på ☰-ikonen till vänster i adressfältet, sedan på Dela",
     iosStep3: "Välj Lägg till på hemskärmen",
     installStepOpen: "Öppna appen från den nya ikonen och ange din adress",
     androidStep1: "Öppna sidan i Chrome på telefonen",
@@ -130,7 +130,7 @@ export const t = {
     how: [
       "Skriv in din adress, så hämtas hämtdagarna för dina kärl från Stockholm Vatten och Avfall.",
       "Välj när du vill bli påmind, till exempel kvällen innan kl. 19.",
-      "Lägg appen på hemskärmen och slå på notiser. iPhone: Safari → Dela → Lägg till på hemskärmen. Android: Chrome → ⋮ → Lägg till på startskärmen.",
+      "Lägg appen på hemskärmen och slå på notiser. iPhone: Safari → ☰ → Dela → Lägg till på hemskärmen. Android: Chrome → ⋮ → Lägg till på startskärmen.",
       "Hämtdagarna uppdateras automatiskt, även när en helgdag flyttar tömningen.",
     ],
     howOwnBins:
@@ -175,7 +175,7 @@ export const t = {
     on: "Notiser är på för den här telefonen.",
     off: "Notiser är av. Slå på dem så får du påminnelsen även när appen är stängd.",
     iosHint:
-      "På iPhone kräver notiser den installerade appen: öppna sidan i Safari, välj ⋯ (Mer) → Dela → Lägg till på hemskärmen, och slå på notiser därifrån.",
+      "På iPhone kräver notiser den installerade appen: öppna sidan i Safari, tryck på ☰-ikonen till vänster i adressfältet → Dela → Lägg till på hemskärmen, och slå på notiser därifrån.",
     unsupported: "Den här webbläsaren stöder inte notiser.",
     permissionDenied: "Notiser nekades. Tillåt dem i telefonens inställningar och försök igen.",
     failed: (msg: string) => `Det gick inte: ${msg}`,
